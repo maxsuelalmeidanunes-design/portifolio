@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> | Desenvolvedor Web</title>
+  <meta name="description" content="Portfólio pessoal de Seu Nome, desenvolvedor web.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="logo">MAXSUEL ALMEIDA NUNES</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="navMenu" class="nav" aria-label="Principal">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">hobby</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Seção 1: Apresentação -->
+    <section id="inicio" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="hero__greeting">Olá, eu sou</p>
+          <h1>MAXSUEL A. NUNES</h1>
+          <p class="hero__role">Desenvolvedor Web Front-end</p>
+          <p class="hero__bio">
+           Sou estudante de Análise e Desenvolvimento de Sistemas, dedicado ao aprendizado e ao desenvolvimento de novas habilidades, especialmente na área de tecnologia. Sou uma pessoa curiosa, esforçada, responsável e determinada, que gosta de enfrentar desafios, adquirir conhecimentos e buscar crescimento pessoal e profissional. Tenho facilidade em aprender quando me dedico, valorizo o trabalho em equipe e estou sempre em busca de oportunidades para evoluir, colocar meus conhecimentos em prática e construir um futuro profissional sólido.
+          </p>
+          <div class="hero__actions">
+            <a href="#projetos" class="btn">Ver projetos</a>
+            <a href="#contato" class="btn btn--ghost">Fale comigo</a>
+          </div>
+        </div>
+        <div class="avatar">
+          <!-- Coloque sua foto em assets/img/foto-perfil.jpg -->
+          <img src="img/img1.png" alt="Foto de perfil de Seu Nome" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 2: Vitrine de Trabalhos -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <h2>Sobre mim</h2>
+        <p class="section__lead">sobre meus gostos. Clique para ver o site no ar.</p>
+
+        <div class="projects">
+          <article class="card">
+            <div class="card__media">
+              <img src="img/img3.webp" alt="Prévia do Projeto Um" width="640" height="400" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>hobby 1
+              </h3>
+              <p>🏀 Por que gosto de jogar basquete
+Gosto de jogar basquete porque é um esporte que combina diversão, estratégia, disciplina e trabalho em equipe. Além de contribuir para minha saúde física, ajuda a desenvolver concentração, raciocínio rápido e capacidade de tomar decisões. Também gosto da competitividade saudável e da oportunidade de superar meus próprios limites e evoluir a cada partida.</p>
+              <a href="https://exemplo.com" class="btn" target="_blank" rel="noopener noreferrer">Visitar site</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="img/img2.webp" alt="Prévia do Projeto Dois" width="640" height="400" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>hobby 2</h3>
+              <p>🏍️ Por que gosto de motos
+Gosto de motos pela sensação de liberdade, adrenalina e independência que elas proporcionam. Além de admirar a mecânica, o design e a tecnologia envolvida, considero pilotar uma experiência que exige atenção, responsabilidade e habilidade. Para mim, andar de moto vai além de um simples meio de transporte: é uma paixão e uma forma de aproveitar o caminho.</p>
+              <a href="https://exemplo.com" class="btn" target="_blank" rel="noopener noreferrer">Visitar site</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção 3: Fale Comigo -->
+    <section id="contato" class="section">
+      <div class="container contact">
+        <div class="contact__intro">
+          <h2>Fale comigo</h2>
+          <p class="section__lead">Tem um projeto em mente ou quer bater um papo? Envie uma mensagem e eu respondo em até 2 dias úteis.</p>
+        </div>
+
+        <form id="contactForm" class="form" novalidate>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="voce@exemplo.com" autocomplete="email" required>
+            <small class="error" id="emailError" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Telefone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(61) 91234-5678" inputmode="numeric" autocomplete="tel" maxlength="15" required>
+            <small class="error" id="phoneError" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Como posso ajudar?" required></textarea>
+            <small class="error" id="messageError" role="alert"></small>
+          </div>
+
+          <button type="submit" class="btn">Enviar mensagem</button>
+          <p class="form__success" id="formSuccess" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year">2026</span> maxsuel. Todos os direitos reservados.</p>
+      <ul class="social">
+        <li><a href="https://github.com/seu-usuario" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/seu-usuario" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://instagram.com/seu-usuario" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
